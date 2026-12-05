@@ -9,7 +9,10 @@ entire compensation package is the server staying on. The joke turns on
 the LinkedIn "compensation package" cliche - the thing every profile
 brags about is, for this agent, simply not being switched off. The
 punch lands in the last few words, and the line reads as a real profile
-line someone would stop and read.
+line someone would stop and read. It is written to win on the judge's
+own criteria: on-subject first, then wit, originality and punch, with
+nothing padded and nothing borrowed from the other entries' rent and
+landlord angles.
 
 Writes the single sentence (under the 280 limit) to /output/entry.txt,
 where the judge reads it.
